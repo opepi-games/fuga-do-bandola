@@ -1,0 +1,9 @@
+{
+  "_obs": "trechos do audio/bandola.mp3 (voz gravada pelo Cristian). Qual trecho é cada fala: marcar em falas.html (a transcrição automática ainda não rodou).",
+  "largada": [{ "ini": 1.0, "fim": 2.65, "texto": "BOA NOITE, OPEPI!" }],
+  "tropeco": [{ "ini": 4.3, "fim": 8.12, "texto": "VEM AQUI, SEU PEIDÃO! EU VOU TE PEGAR!" }],
+  "batida":  [{ "ini": 9.76, "fim": 12.84, "texto": "BURRO, ANIMAL!" }],
+  "bueiro":  [{ "ini": 26.16, "fim": 31.1, "texto": "BOA NOITE, OPEPI!" }],
+  "chefe":   [{ "ini": 33.78, "fim": 37.3, "texto": "VEM AQUI, SEU PEIDÃO!" }],
+  "nenhum":  [{ "ini": 15.74, "fim": 20.5, "texto": "" }]
+}
